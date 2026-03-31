@@ -2,4 +2,5 @@
 # git basic
 let's learn git!
 
-- [GIT BASIC]
+- [GIT BASIC]## agenda
+- [GIT BASIC](chapter1.md)
